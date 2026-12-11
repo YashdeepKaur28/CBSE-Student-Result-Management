@@ -1,64 +1,46 @@
-# CBSE Student Result Management System
+# CBSE Result Portal
 
-A Java-based web application developed to manage CBSE student results efficiently. The system provides a centralized platform for managing student result information and accessing academic records.
+A full-stack web application for managing CBSE student results. The application is built with **Java and Spring MVC** and follows the **Model-View-Controller (MVC)** pattern. It provides separate flows for authentication, student result management, and result export.
 
-## Overview
-
-The **CBSE Student Result Management System** is developed using Java and Spring MVC. It follows the Model-View-Controller (MVC) architecture to separate application logic, user interface, and request handling.
-
-The project aims to simplify result management through a structured web-based application.
-
-## Technologies Used
-
-- **Backend:** Java, Spring MVC
-- **Database:** Oracle XE
-- **Database Connectivity:** JDBC
-- **Frontend:** HTML, CSS, JavaScript, AJAX
-- **Web Services:** REST APIs, JSON, Jersey/JAX-RS
-- **Server:** Oracle WebLogic
-- **Tools:** Eclipse IDE, Git, GitHub
-
-## Key Features
-
-- Student result management
-- Student academic record handling
-- Database connectivity using JDBC
-- MVC-based application architecture
-- Request handling through Spring MVC controllers
-- REST API integration and JSON data handling
-- Asynchronous communication using AJAX
-- Session-based authentication
-- Remember Me functionality using cookies
-- Exporting result data to Excel
-
-## Project Architecture
-
-The application follows the Model-View-Controller (MVC) architecture.
-
-| Component | Responsibility |
-|---|---|
-| Model | Manages application data |
-| View | Displays information to users |
-| Controller | Handles incoming requests and coordinates application operations |
-
-## Database
-
-Oracle XE is used to store and manage application data. JDBC is used for database connectivity and executing SQL operations.
-
-## Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Developing Java web applications.
-- Understanding Spring MVC architecture.
-- Working with JDBC and Oracle XE.
-- Implementing REST APIs and JSON handling.
-- Integrating frontend functionality using AJAX.
-- Managing HTTP sessions and cookies.
-- Understanding web application deployment.
-
-
+**Note:** This project uses **Spring MVC with JSP views** and AJAX-based frontend interactions. 
 
 ---
 
-**Developed by:** Yashdeep Kaur
+## Features
+
+- Student result management (add/update/view student results)
+- Session-based authentication
+- Cookie-based “Remember Me” functionality
+- AJAX-based frontend interactions for data submission and rendering without full page reloads
+- Excel export for result data
+- Layered application structure using Spring MVC controllers, service layer, and JSP views
+- Database connectivity using JDBC
+- Deployment on Oracle WebLogic Server using JNDI DataSources
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Language | Java |
+| Web Framework | Spring MVC |
+| View Layer | JSP, HTML, CSS, JavaScript |
+| Frontend Interaction | AJAX |
+| Database | Oracle XE |
+| Data Access | JDBC |
+| Server | Oracle WebLogic Server |
+| Build Tool | Maven |
+| Data Source | JNDI DataSource (container-managed) |
+
+---
+
+## Architecture
+
+The application follows the MVC pattern:
+
+- **Controller layer:** Spring MVC `@Controller` classes handle HTTP requests using `@RequestMapping`.
+- **Service layer:** Contains business logic for authentication and result management.
+- **View layer:** JSP pages render the UI.
+- **Data access layer:** JDBC is used to interact with Oracle XE.
+- **Deployment:** The application is packaged as a WAR and deployed on Oracle WebLogic Server.
